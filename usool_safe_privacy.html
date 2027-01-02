@@ -1,50 +1,350 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>سياسة الخصوصية - خزنة الأصول | Privacy Policy - Wealth Vault</title>
-  <style>
-    body { font-family: Tahoma, Arial, sans-serif; line-height: 1.8; max-width: 800px; margin: 40px auto; padding: 20px; color: #222; background: #f9f9fb; }
-    .card { background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); margin-bottom: 30px; }
-    h1, h2 { color: #1a4d2e; }
-    hr { border: 0; border-top: 1px solid #eee; margin: 30px 0; }
-    .en { direction: ltr; text-align: left; font-family: Arial, sans-serif; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية - خزنة الأصول | Privacy Policy - Wealth Vault</title>
+<style>
+  :root {
+    --bg: #080d1a;
+    --bg-gradient: radial-gradient(circle at top center, #172554 0%, #080d1a 65%);
+    --card: #10192e;
+    --card-border: #233354;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --gold: #fbbf24;
+    --gold-soft: #fde68a;
+    --gold-glow: rgba(251, 191, 36, 0.14);
+    --emerald: #34d399;
+    --emerald-glow: rgba(52, 211, 153, 0.12);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+    background: var(--bg-gradient);
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    min-height: 100vh;
+    padding: 20px 16px 48px;
+  }
+
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+  }
+
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background: rgba(16, 25, 46, 0.88);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 12px 18px;
+    margin-bottom: 22px;
+    position: sticky;
+    top: 12px;
+    z-index: 100;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 1.06rem;
+    color: var(--text);
+  }
+
+  .brand-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #d97706, #fbbf24);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    box-shadow: 0 0 16px rgba(251, 191, 36, 0.35);
+  }
+
+  .lang-switch {
+    display: flex;
+    gap: 8px;
+    background: #080d1a;
+    padding: 4px;
+    border-radius: 12px;
+    border: 1px solid var(--card-border);
+  }
+
+  .lang-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    padding: 7px 14px;
+    border-radius: 9px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: inherit;
+  }
+
+  .lang-btn:hover {
+    color: var(--text);
+  }
+
+  .lang-btn.active {
+    background: linear-gradient(135deg, #f59e0b, #fbbf24);
+    color: #080d1a;
+    box-shadow: 0 2px 10px rgba(251, 191, 36, 0.35);
+  }
+
+  .hero {
+    text-align: center;
+    padding: 30px 22px;
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+  }
+
+  .hero h1 {
+    font-size: 1.65rem;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #ffffff, #fde68a, #fbbf24);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero .date {
+    display: inline-block;
+    font-size: 0.86rem;
+    color: var(--gold-soft);
+    background: var(--gold-glow);
+    padding: 4px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(251, 191, 36, 0.35);
+    margin-bottom: 14px;
+  }
+
+  .hero .intro {
+    color: #cbd5e1;
+    font-size: 0.97rem;
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  .section-card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    transition: border-color 0.2s ease;
+  }
+
+  .section-card:hover {
+    border-color: #364e7a;
+  }
+
+  .section-card h2 {
+    font-size: 1.08rem;
+    color: var(--gold-soft);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section-card p {
+    color: #e2e8f0;
+    font-size: 0.97rem;
+  }
+
+  .section-card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .section-card li {
+    color: #e2e8f0;
+    font-size: 0.96rem;
+    padding-inline-start: 16px;
+    position: relative;
+  }
+
+  .section-card li::before {
+    content: "•";
+    color: var(--gold);
+    font-weight: bold;
+    position: absolute;
+    inset-inline-start: 0;
+  }
+
+  .highlight-card {
+    background: linear-gradient(180deg, var(--card), rgba(52, 211, 153, 0.1));
+    border: 1px solid rgba(52, 211, 153, 0.35);
+  }
+
+  .highlight-card h2 {
+    color: var(--emerald);
+  }
+
+  .link {
+    color: var(--gold-soft);
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px dashed var(--gold-soft);
+  }
+
+  .link:hover {
+    opacity: 0.85;
+  }
+
+  .lang-panel {
+    display: none;
+    animation: fadeIn 0.25s ease;
+  }
+
+  .lang-panel.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.86rem;
+    margin-top: 28px;
+  }
+
+  @media (max-width: 520px) {
+    .top-bar {
+      flex-direction: column;
+      gap: 12px;
+    }
+    .hero h1 {
+      font-size: 1.4rem;
+    }
+  }
+</style>
 </head>
 <body>
-  <div class="card">
-    <h1>سياسة الخصوصية - تطبيق خزنة الأصول (Wealth Vault)</h1>
-    <p><strong>تاريخ التحديث:</strong> ديسمبر 2026</p>
-    <p>نحن في تطبيق <strong>"خزنة الأصول" (Wealth Vault)</strong> نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية والمالية بالكامل.</p>
-    <h2>1. جمع البيانات وتخزينها</h2>
-    <p>جميع البيانات التي تدخلها في التطبيق (مثل كميات الذهب، الأسهم، صناديق الاستثمار، والأسعار) يتم تخزينها <strong>محلياً على هاتفك فقط</strong>. لا نقوم بجمع أو إرسال أو تخزين أي من بياناتك المالية على خوادم خارجية.</p>
-    <h2>2. الأذونات المطلوبة</h2>
-    <ul>
-      <li><strong>الوصول إلى الإنترنت:</strong> يُستخدم فقط لجلب أحدث أسعار الذهب والأصول وعرض الإعلانات.</li>
-      <li><strong>التخزين (Storage):</strong> يُستخدم فقط عند قيامك بتصدير أو استيراد نسخة احتياطية لبياناتك بصيغة Excel بناءً على طلبك.</li>
-    </ul>
-    <h2>3. الإعلانات (خدمات الطرف الثالث)</h2>
-    <p>يستخدم التطبيق خدمة <strong>Google AdMob</strong> لعرض الإعلانات. قد تستخدم هذه الخدمة معرّفات الإعلانات الخاصة بالجهاز لتقديم إعلانات مناسبة وفقاً لسياسة خصوصية Google.</p>
-    <h2>4. التواصل معنا</h2>
-    <p>لأي استفسارات بخصوص الخصوصية، يمكنك التواصل مع مطور التطبيق (Asaad Rasheed).</p>
-  </div>
 
-  <div class="card en">
-    <h1>Privacy Policy - Wealth Vault</h1>
-    <p><strong>Last Updated:</strong> December 2026</p>
-    <p><strong>Wealth Vault</strong> respects your privacy and is committed to protecting your personal and financial data.</p>
-    <h2>1. Data Collection & Storage</h2>
-    <p>All financial records you enter into the app (Gold, Stocks, Funds, and prices) are stored <strong>locally on your device only</strong>. We do not collect, transmit, or store your personal financial data on external servers.</p>
-    <h2>2. App Permissions</h2>
-    <ul>
-      <li><strong>Internet Access:</strong> Used solely to fetch live asset prices and display advertisements.</li>
-      <li><strong>Storage Access:</strong> Used only when you manually export or import Excel backup files of your data.</li>
-    </ul>
-    <h2>3. Third-Party Advertising</h2>
-    <p>This app uses <strong>Google AdMob</strong> to serve ads. AdMob may use device advertising identifiers in accordance with Google's Privacy Policy.</p>
-    <h2>4. Contact Us</h2>
-    <p>If you have any questions regarding this Privacy Policy, please contact the developer (Asaad Rasheed).</p>
-  </div>
+<div class="container">
+  <header class="top-bar">
+    <div class="brand">
+      <span class="brand-icon">🏦</span>
+      <span id="brand-title">خزنة الأصول (Wealth Vault)</span>
+    </div>
+    <div class="lang-switch" role="tablist" aria-label="Language Switcher">
+      <button class="lang-btn active" id="btn-ar" onclick="switchLang('ar')">العربية</button>
+      <button class="lang-btn" id="btn-en" onclick="switchLang('en')">English</button>
+    </div>
+  </header>
+
+  <!-- Arabic -->
+  <main id="panel-ar" class="lang-panel active" dir="rtl" lang="ar">
+    <div class="hero">
+      <h1>سياسة الخصوصية - تطبيق خزنة الأصول (Wealth Vault)</h1>
+      <span class="date">تاريخ التحديث: ديسمبر 2026</span>
+      <p class="intro">نحن في تطبيق <strong>"خزنة الأصول" (Wealth Vault)</strong> نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية والمالية بالكامل.</p>
+    </div>
+
+    <div class="section-card highlight-card">
+      <h2>🔒 1. جمع البيانات وتخزينها</h2>
+      <p>جميع البيانات التي تدخلها في التطبيق (مثل كميات الذهب، الأسهم، صناديق الاستثمار، والأسعار) يتم تخزينها <strong>محلياً على هاتفك فقط</strong>. لا نقوم بجمع أو إرسال أو تخزين أي من بياناتك المالية على خوادم خارجية.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>⚙️ 2. الأذونات المطلوبة</h2>
+      <ul>
+        <li><strong>الوصول إلى الإنترنت:</strong> يُستخدم فقط لجلب أحدث أسعار الذهب والأصول وعرض الإعلانات.</li>
+        <li><strong>التخزين (Storage):</strong> يُستخدم فقط عند قيامك بتصدير أو استيراد نسخة احتياطية لبياناتك بصيغة Excel بناءً على طلبك.</li>
+      </ul>
+    </div>
+
+    <div class="section-card">
+      <h2>📢 3. الإعلانات (خدمات الطرف الثالث)</h2>
+      <p>يستخدم التطبيق خدمة <strong>Google AdMob</strong> لعرض الإعلانات. قد تستخدم هذه الخدمة معرّفات الإعلانات الخاصة بالجهاز لتقديم إعلانات مناسبة وفقاً لسياسة خصوصية Google.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>✉️ 4. التواصل معنا</h2>
+      <p>لأي استفسارات بخصوص الخصوصية، يمكنك التواصل مع مطور التطبيق (Asaad Rasheed): <a class="link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- English -->
+  <main id="panel-en" class="lang-panel" dir="ltr" lang="en">
+    <div class="hero">
+      <h1>Privacy Policy - Wealth Vault</h1>
+      <span class="date">Last Updated: December 2026</span>
+      <p class="intro"><strong>Wealth Vault</strong> respects your privacy and is committed to protecting your personal and financial data.</p>
+    </div>
+
+    <div class="section-card highlight-card">
+      <h2>🔒 1. Data Collection &amp; Storage</h2>
+      <p>All financial records you enter into the app (Gold, Stocks, Funds, and prices) are stored <strong>locally on your device only</strong>. We do not collect, transmit, or store your personal financial data on external servers.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>⚙️ 2. App Permissions</h2>
+      <ul>
+        <li><strong>Internet Access:</strong> Used solely to fetch live asset prices and display advertisements.</li>
+        <li><strong>Storage Access:</strong> Used only when you manually export or import Excel backup files of your data.</li>
+      </ul>
+    </div>
+
+    <div class="section-card">
+      <h2>📢 3. Third-Party Advertising</h2>
+      <p>This app uses <strong>Google AdMob</strong> to serve ads. AdMob may use device advertising identifiers in accordance with Google's Privacy Policy.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>✉️ 4. Contact Us</h2>
+      <p>If you have any questions regarding this Privacy Policy, please contact the developer (Asaad Rasheed): <a class="link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 خزنة الأصول (Wealth Vault) • Asaad Rasheed</span>
+  </footer>
+</div>
+
+<script>
+  function switchLang(lang) {
+    const isAr = lang === 'ar';
+    document.documentElement.lang = lang;
+    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+
+    document.getElementById('panel-ar').classList.toggle('active', isAr);
+    document.getElementById('panel-en').classList.toggle('active', !isAr);
+
+    document.getElementById('btn-ar').classList.toggle('active', isAr);
+    document.getElementById('btn-en').classList.toggle('active', !isAr);
+
+    document.getElementById('brand-title').textContent = isAr ? 'خزنة الأصول (Wealth Vault)' : 'Wealth Vault';
+  }
+</script>
+
 </body>
 </html>
