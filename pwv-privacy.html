@@ -1,222 +1,692 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PW Vault – Privacy Policy</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      line-height: 1.65;
-      color: #1f2937;
-      background-color: #f9fafb;
-      margin: 0;
-      padding: 20px;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PW Vault – سياسة الخصوصية | Privacy Policy</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --bg-gradient: radial-gradient(circle at top center, #1e1b4b 0%, #0b1120 65%);
+    --card: #131c31;
+    --card-border: #26334d;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent-secondary: #818cf8;
+    --accent-glow: rgba(56, 189, 248, 0.14);
+    --highlight-bg: rgba(56, 189, 248, 0.08);
+    --highlight-border: rgba(56, 189, 248, 0.35);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+    background: var(--bg-gradient);
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    min-height: 100vh;
+    padding: 20px 16px 48px;
+  }
+
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+  }
+
+  .top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background: rgba(19, 28, 49, 0.88);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 12px 18px;
+    margin-bottom: 22px;
+    position: sticky;
+    top: 12px;
+    z-index: 100;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 1.08rem;
+    color: var(--text);
+    white-space: nowrap;
+  }
+
+  .brand-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    box-shadow: 0 0 16px rgba(56, 189, 248, 0.4);
+  }
+
+  .lang-selector-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .lang-select {
+    appearance: none;
+    background: #0b1120;
+    color: var(--text);
+    border: 1px solid var(--card-border);
+    border-radius: 11px;
+    padding: 8px 34px 8px 14px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%2338bdf8' viewBox='0 0 16 16'%3E%3Cpath d='M4.646 6.646a.5.5 0 0 1 .708 0L8 9.293l2.646-2.647a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 0 1 0-.708z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+  }
+
+  html[dir="rtl"] .lang-select {
+    padding: 8px 14px 8px 34px;
+    background-position: left 10px center;
+  }
+
+  .lang-select:hover, .lang-select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-glow);
+  }
+
+  .hero {
+    text-align: center;
+    padding: 30px 20px;
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  }
+
+  .hero h1 {
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+    background: linear-gradient(90deg, #ffffff, #7dd3fc, #a5b4fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero .date {
+    display: inline-block;
+    font-size: 0.88rem;
+    color: var(--accent);
+    background: var(--accent-glow);
+    padding: 4px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+  }
+
+  .section-card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 14px;
+    transition: border-color 0.2s ease, transform 0.15s ease;
+  }
+
+  .section-card:hover {
+    border-color: #3b4f75;
+  }
+
+  .section-card h2 {
+    font-size: 1.12rem;
+    color: var(--accent);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section-card p {
+    color: #e2e8f0;
+    font-size: 0.98rem;
+  }
+
+  .highlight-box {
+    background: var(--highlight-bg);
+    border: 1px solid var(--highlight-border);
+    border-radius: 14px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    color: #e0f2fe;
+    font-weight: 600;
+    font-size: 0.96rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .legal-box {
+    background: rgba(15, 23, 42, 0.65);
+    border: 1px solid var(--card-border);
+    border-radius: 14px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+
+  .legal-box ul {
+    margin-top: 8px;
+    padding-inline-start: 20px;
+  }
+
+  .contact-link {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px dashed var(--accent);
+  }
+
+  .contact-link:hover {
+    opacity: 0.85;
+  }
+
+  .lang-panel {
+    display: none;
+    animation: fadeIn 0.25s ease;
+  }
+
+  .lang-panel.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.86rem;
+    margin-top: 28px;
+  }
+
+  @media (max-width: 500px) {
+    .top-bar {
+      flex-direction: column;
+      align-items: stretch;
     }
-    .container {
-      max-width: 820px;
-      margin: 0 auto;
-      background: #ffffff;
-      padding: 32px;
-      border-radius: 12px;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-    }
-    .lang-nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
+    .brand {
       justify-content: center;
-      padding-bottom: 20px;
-      margin-bottom: 28px;
-      border-bottom: 1px solid #e5e7eb;
     }
-    .lang-nav a {
-      text-decoration: none;
-      color: #2563eb;
-      font-weight: 500;
-      padding: 4px 10px;
-      border-radius: 6px;
-      background: #eff6ff;
-      font-size: 0.95rem;
+    .lang-select {
+      width: 100%;
     }
-    .lang-nav a:hover {
-      background: #dbeafe;
+    .hero h1 {
+      font-size: 1.42rem;
     }
-    section {
-      padding-bottom: 28px;
-      margin-bottom: 28px;
-      border-bottom: 1px solid #e5e7eb;
-    }
-    section:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-      padding-bottom: 0;
-    }
-    h1 {
-      font-size: 1.6rem;
-      color: #111827;
-      margin-top: 0;
-    }
-    h2 {
-      font-size: 1.2rem;
-      color: #1f2937;
-      margin-top: 20px;
-      margin-bottom: 8px;
-    }
-    p {
-      margin: 8px 0;
-    }
-    ul {
-      padding-inline-start: 22px;
-      margin: 10px 0;
-    }
-    li {
-      margin-bottom: 6px;
-    }
-  </style>
+  }
+</style>
 </head>
 <body>
-  <div class="container">
-    <nav class="lang-nav" aria-label="Language navigation">
-      <a href="#ar">العربية</a>
-      <a href="#en">English</a>
-      <a href="#fr">Français</a>
-      <a href="#es">Español</a>
-      <a href="#tr">Türkçe</a>
-      <a href="#de">Deutsch</a>
-      <a href="#it">Italiano</a>
-      <a href="#ru">Русский</a>
-      <a href="#zh">中文</a>
-      <a href="#ur">اردو</a>
-    </nav>
 
-    <section id="ar" dir="rtl" lang="ar">
+<div class="container">
+  <header class="top-bar">
+    <div class="brand">
+      <span class="brand-icon">🔐</span>
+      <span>PW Vault</span>
+    </div>
+    <div class="lang-selector-wrap">
+      <select id="langSelect" class="lang-select" aria-label="Select Language" onchange="switchLang(this.value)">
+        <option value="ar" selected>🌐 العربية</option>
+        <option value="en">🌐 English</option>
+        <option value="fr">🌐 Français</option>
+        <option value="es">🌐 Español</option>
+        <option value="tr">🌐 Türkçe</option>
+        <option value="de">🌐 Deutsch</option>
+        <option value="it">🌐 Italiano</option>
+        <option value="ru">🌐 Русский</option>
+        <option value="zh">🌐 中文</option>
+        <option value="ur">🌐 اردو</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- Arabic -->
+  <main id="panel-ar" class="lang-panel active" dir="rtl" lang="ar">
+    <div class="hero">
       <h1>سياسة الخصوصية لتطبيق PW Vault</h1>
-      <h2>البيانات التي يعالجها التطبيق</h2>
+      <span class="date">آخر تحديث: 1 يناير 2027</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🔒 البيانات التي يعالجها التطبيق</h2>
       <p>ملفاتك وكلمة السر لا تُرسل إلى المطور ولا إلى أي خادم تابع له. لا يوجد حساب ولا تسجيل. يفتح التطبيق فقط الملفات التي تختارها أو الصور التي تلتقطها.</p>
+    </div>
 
-      <h2>الإعلانات</h2>
+    <div class="section-card">
+      <h2>📢 الإعلانات</h2>
       <p>يعرض التطبيق إعلانات عبر Huawei Ads (Petal Ads). مكتبة الإعلانات تتصل بالإنترنت وقد تجمع معلومات الجهاز والشبكة ومعرّف الإعلانات، وتعالجها Huawei وفق سياسة الخصوصية الخاصة بها. ملفاتك لا تُرسل للمعلنين.</p>
+    </div>
 
-      <h2>الأطفال</h2>
+    <div class="highlight-box">
+      <span>✅</span>
+      <span>يمكنك رفض الإعلانات أو سحب موافقتك في أي وقت من الإعدادات، ويظل التطبيق يعمل. الإعلانات غير مخصصة.</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🛡️ الأطفال</h2>
       <p>التطبيق غير موجه للأطفال.</p>
+    </div>
 
-      <h2>حذف بياناتك</h2>
+    <div class="section-card">
+      <h2>🗑️ حذف بياناتك</h2>
       <p>مسح التطبيق من الهاتف يحذف بياناته. ويمكنك إعادة ضبط معرّف الإعلانات من إعدادات الهاتف.</p>
+    </div>
 
-      <h2>التغييرات والتواصل</h2>
-      <p>قد تُحدّث هذه السياسة، ويظهر تاريخ آخر تحديث هنا: 1 يناير 2027. للتواصل: asaadrasheed@gmail.com</p>
-      <p><strong>يمكنك رفض الإعلانات أو سحب موافقتك في أي وقت من الإعدادات، ويظل التطبيق يعمل. الإعلانات غير مخصصة.</strong></p>
+    <div class="section-card">
+      <h2>✉️ التغييرات والتواصل</h2>
+      <p>قد تُحدّث هذه السياسة، ويظهر تاريخ آخر تحديث هنا: 1 يناير 2027. للتواصل: <a class="contact-link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
 
+    <div class="legal-box">
       <p>الحقوق محفوظة لـ Asaad S. A. Rasheed. التطبيق مرخص لاستخدامك الشخصي والقانوني، ويُقدَّم كما هو دون ضمان.</p>
       <ul>
         <li>التطبيق يعرض إعلانات في صفحة الإعدادات، ومكتبة الإعلانات تتصل بالإنترنت وتجمع بيانات عن الجهاز. ملفاتك لا تُرسل.</li>
       </ul>
-    </section>
+    </div>
+  </main>
 
-    <section id="en" dir="ltr" lang="en">
+  <!-- English -->
+  <main id="panel-en" class="lang-panel" dir="ltr" lang="en">
+    <div class="hero">
       <h1>PW Vault Privacy Policy</h1>
-      <h2>Data the app handles</h2>
+      <span class="date">Last updated: 1 January 2027</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🔒 Data the app handles</h2>
       <p>Your files and passwords are not sent to the developer or to any server of the developer. There is no account or sign-up. The app opens only the files you pick and the photos you take.</p>
+    </div>
 
-      <h2>Ads</h2>
+    <div class="section-card">
+      <h2>📢 Ads</h2>
       <p>The app shows ads through Huawei Ads (Petal Ads). The ad library connects to the internet and may collect device and network information and the advertising identifier, processed by Huawei under its own privacy policy. Your files are not sent to advertisers.</p>
+    </div>
 
-      <h2>Children</h2>
+    <div class="highlight-box">
+      <span>✅</span>
+      <span>You can refuse ads or withdraw your consent at any time in Settings; the app keeps working. Ads are not personalised.</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🛡️ Children</h2>
       <p>The app is not directed at children.</p>
+    </div>
 
-      <h2>Deleting your data</h2>
+    <div class="section-card">
+      <h2>🗑️ Deleting your data</h2>
       <p>Uninstalling the app removes its data. You can reset the advertising identifier in your phone settings.</p>
+    </div>
 
-      <h2>Changes and contact</h2>
-      <p>This policy may be updated; last updated 1 January 2027. Contact: asaadrasheed@gmail.com</p>
-      <p><strong>You can refuse ads or withdraw your consent at any time in Settings; the app keeps working. Ads are not personalised.</strong></p>
+    <div class="section-card">
+      <h2>✉️ Changes and contact</h2>
+      <p>This policy may be updated; last updated 1 January 2027. Contact: <a class="contact-link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
 
+    <div class="legal-box">
       <p>All rights reserved to Asaad S. A. Rasheed. The app is licensed for your personal, lawful use and is provided as is, without warranty.</p>
       <ul>
         <li>The app shows ads in Settings. The ad library connects to the internet and collects device data. Your files are not sent.</li>
       </ul>
-    </section>
+    </div>
+  </main>
 
-    <section id="fr" dir="ltr" lang="fr">
+  <!-- French -->
+  <main id="panel-fr" class="lang-panel" dir="ltr" lang="fr">
+    <div class="hero">
       <h1>PW Vault – Politique de confidentialité</h1>
+      <span class="date">2027-01-01</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🔒 Données et chiffrement</h2>
       <p>Vos fichiers sont chiffrés sur le téléphone. Le développeur ne les reçoit pas. Aucun compte n'est requis.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>📢 Publicités</h2>
       <p>Les publicités Huawei Ads utilisent Internet et peuvent collecter des informations sur l'appareil, le réseau et l'identifiant publicitaire. Vos fichiers ne sont pas envoyés.</p>
+    </div>
+
+    <div class="highlight-box">
+      <span>✅</span>
+      <span>Vous pouvez refuser les publicités ou retirer votre accord dans les réglages ; l'application continue de fonctionner. Publicités non personnalisées.</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🛡️ Enfants</h2>
       <p>L'application ne s'adresse pas aux enfants.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>🗑️ Suppression des données</h2>
       <p>La désinstallation supprime les données de l'application.</p>
-      <p>Contact: asaadrasheed@gmail.com (2027-01-01)</p>
-      <p><strong>Vous pouvez refuser les publicités ou retirer votre accord dans les réglages ; l'application continue de fonctionner. Publicités non personnalisées.</strong></p>
-    </section>
+    </div>
 
-    <section id="es" dir="ltr" lang="es">
+    <div class="section-card">
+      <h2>✉️ Contact</h2>
+      <p>Contact: <a class="contact-link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- Spanish -->
+  <main id="panel-es" class="lang-panel" dir="ltr" lang="es">
+    <div class="hero">
       <h1>PW Vault – Política de privacidad</h1>
+      <span class="date">2027-01-01</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🔒 Datos y cifrado</h2>
       <p>Tus archivos se cifran en el teléfono. El desarrollador no los recibe. No hay cuenta.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>📢 Anuncios</h2>
       <p>Los anuncios de Huawei Ads usan Internet y pueden recoger datos del dispositivo, la red y el identificador publicitario. Tus archivos no se envían.</p>
+    </div>
+
+    <div class="highlight-box">
+      <span>✅</span>
+      <span>Puedes rechazar los anuncios o retirar tu consentimiento en Ajustes; la app sigue funcionando. Anuncios no personalizados.</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🛡️ Niños</h2>
       <p>La app no está dirigida a niños.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>🗑️ Eliminación de datos</h2>
       <p>Al desinstalarla se borran sus datos.</p>
-      <p>Contacto: asaadrasheed@gmail.com (2027-01-01)</p>
-      <p><strong>Puedes rechazar los anuncios o retirar tu consentimiento en Ajustes; la app sigue funcionando. Anuncios no personalizados.</strong></p>
-    </section>
+    </div>
 
-    <section id="tr" dir="ltr" lang="tr">
+    <div class="section-card">
+      <h2>✉️ Contacto</h2>
+      <p>Contacto: <a class="contact-link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- Turkish -->
+  <main id="panel-tr" class="lang-panel" dir="ltr" lang="tr">
+    <div class="hero">
       <h1>PW Vault – Gizlilik Politikası</h1>
+      <span class="date">2027-01-01</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🔒 Veriler ve Şifreleme</h2>
       <p>Dosyalarınız telefonda şifrelenir. Geliştirici onları almaz. Hesap yoktur.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>📢 Reklamlar</h2>
       <p>Huawei Ads reklamları interneti kullanır; cihaz, ağ ve reklam kimliği bilgilerini toplayabilir. Dosyalarınız gönderilmez.</p>
+    </div>
+
+    <div class="highlight-box">
+      <span>✅</span>
+      <span>Reklamları reddedebilir veya onayınızı Ayarlar'dan geri alabilirsiniz; uygulama çalışmaya devam eder. Reklamlar kişiselleştirilmez.</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🛡️ Çocuklar</h2>
       <p>Uygulama çocuklara yönelik değildir.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>🗑️ Verilerin Silinmesi</h2>
       <p>Uygulamayı kaldırmak verilerini siler.</p>
-      <p>İletişim: asaadrasheed@gmail.com (2027-01-01)</p>
-      <p><strong>Reklamları reddedebilir veya onayınızı Ayarlar'dan geri alabilirsiniz; uygulama çalışmaya devam eder. Reklamlar kişiselleştirilmez.</strong></p>
-    </section>
+    </div>
 
-    <section id="de" dir="ltr" lang="de">
+    <div class="section-card">
+      <h2>✉️ İletişim</h2>
+      <p>İletişim: <a class="contact-link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- German -->
+  <main id="panel-de" class="lang-panel" dir="ltr" lang="de">
+    <div class="hero">
       <h1>PW Vault – Datenschutzerklärung</h1>
+      <span class="date">2027-01-01</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🔒 Daten & Verschlüsselung</h2>
       <p>Ihre Dateien werden auf dem Telefon verschlüsselt. Der Entwickler erhält sie nicht. Kein Konto nötig.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>📢 Werbung</h2>
       <p>Huawei-Ads-Werbung nutzt das Internet und kann Geräte-, Netzwerkdaten und die Werbe-ID erfassen. Ihre Dateien werden nicht gesendet.</p>
+    </div>
+
+    <div class="highlight-box">
+      <span>✅</span>
+      <span>Sie können Werbung jederzeit in den Einstellungen ablehnen; die App funktioniert weiter. Keine personalisierte Werbung.</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🛡️ Kinder</h2>
       <p>Die App richtet sich nicht an Kinder.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>🗑️ Datenlöschung</h2>
       <p>Beim Deinstallieren werden die App-Daten gelöscht.</p>
-      <p>Kontakt: asaadrasheed@gmail.com (2027-01-01)</p>
-      <p><strong>Sie können Werbung jederzeit in den Einstellungen ablehnen; die App funktioniert weiter. Keine personalisierte Werbung.</strong></p>
-    </section>
+    </div>
 
-    <section id="it" dir="ltr" lang="it">
+    <div class="section-card">
+      <h2>✉️ Kontakt</h2>
+      <p>Kontakt: <a class="contact-link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- Italian -->
+  <main id="panel-it" class="lang-panel" dir="ltr" lang="it">
+    <div class="hero">
       <h1>PW Vault – Informativa sulla privacy</h1>
+      <span class="date">2027-01-01</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🔒 Dati e crittografia</h2>
       <p>I file sono cifrati sul telefono. Lo sviluppatore non li riceve. Non serve un account.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>📢 Annunci</h2>
       <p>Gli annunci Huawei Ads usano Internet e possono raccogliere dati del dispositivo, di rete e l'ID pubblicitario. I tuoi file non vengono inviati.</p>
+    </div>
+
+    <div class="highlight-box">
+      <span>✅</span>
+      <span>Puoi rifiutare gli annunci o revocare il consenso nelle impostazioni; l'app continua a funzionare. Annunci non personalizzati.</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🛡️ Bambini</h2>
       <p>L'app non è destinata ai bambini.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>🗑️ Cancellazione dei dati</h2>
       <p>Disinstallando l'app i suoi dati vengono eliminati.</p>
-      <p>Contatto: asaadrasheed@gmail.com (2027-01-01)</p>
-      <p><strong>Puoi rifiutare gli annunci o revocare il consenso nelle impostazioni; l'app continua a funzionare. Annunci non personalizzati.</strong></p>
-    </section>
+    </div>
 
-    <section id="ru" dir="ltr" lang="ru">
+    <div class="section-card">
+      <h2>✉️ Contatto</h2>
+      <p>Contatto: <a class="contact-link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- Russian -->
+  <main id="panel-ru" class="lang-panel" dir="ltr" lang="ru">
+    <div class="hero">
       <h1>PW Vault – Политика конфиденциальности</h1>
+      <span class="date">2027-01-01</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🔒 Данные и шифрование</h2>
       <p>Файлы шифруются на телефоне. Разработчик их не получает. Учётная запись не нужна.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>📢 Реклама</h2>
       <p>Реклама Huawei Ads использует интернет и может собирать сведения об устройстве, сети и рекламный идентификатор. Ваши файлы не отправляются.</p>
+    </div>
+
+    <div class="highlight-box">
+      <span>✅</span>
+      <span>Вы можете отказаться от рекламы или отозвать согласие в настройках; приложение продолжит работать. Реклама не персонализирована.</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🛡️ Дети</h2>
       <p>Приложение не предназначено для детей.</p>
+    </div>
+
+    <div class="section-card">
+      <h2>🗑️ Удаление данных</h2>
       <p>Удаление приложения стирает его данные.</p>
-      <p>Связь: asaadrasheed@gmail.com (2027-01-01)</p>
-      <p><strong>Вы можете отказаться от рекламы или отозвать согласие в настройках; приложение продолжит работать. Реклама не персонализирована.</strong></p>
-    </section>
+    </div>
 
-    <section id="zh" dir="ltr" lang="zh">
+    <div class="section-card">
+      <h2>✉️ Связь</h2>
+      <p>Связь: <a class="contact-link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- Chinese -->
+  <main id="panel-zh" class="lang-panel" dir="ltr" lang="zh">
+    <div class="hero">
       <h1>PW Vault – 隐私政策</h1>
-      <p>您的文件在手机上加密保存，开发者不会收到。无需账户。</p>
-      <p>Huawei Ads 广告会联网，并可能收集设备、网络信息和广告标识符。您的文件不会被发送。</p>
-      <p>本应用不面向儿童。</p>
-      <p>卸载应用会删除其数据。</p>
-      <p>联系方式: asaadrasheed@gmail.com (2027-01-01)</p>
-      <p><strong>您可随时在设置中拒绝广告或撤回同意，应用照常使用。广告为非个性化广告。</strong></p>
-    </section>
+      <span class="date">2027-01-01</span>
+    </div>
 
-    <section id="ur" dir="rtl" lang="ur">
+    <div class="section-card">
+      <h2>🔒 数据与加密</h2>
+      <p>您的文件在手机上加密保存，开发者不会收到。无需账户。</p>
+    </div>
+
+    <div class="section-card">
+      <h2>📢 广告</h2>
+      <p>Huawei Ads 广告会联网，并可能收集设备、网络信息和广告标识符。您的文件不会被发送。</p>
+    </div>
+
+    <div class="highlight-box">
+      <span>✅</span>
+      <span>您可随时在设置中拒绝广告或撤回同意，应用照常使用。广告为非个性化广告。</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🛡️ 儿童隐私</h2>
+      <p>本应用不面向儿童。</p>
+    </div>
+
+    <div class="section-card">
+      <h2>🗑️ 删除数据</h2>
+      <p>卸载应用会删除其数据。</p>
+    </div>
+
+    <div class="section-card">
+      <h2>✉️ 联系方式</h2>
+      <p>联系方式: <a class="contact-link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- Urdu -->
+  <main id="panel-ur" class="lang-panel" dir="rtl" lang="ur">
+    <div class="hero">
       <h1>PW Vault – رازداری کی پالیسی</h1>
+      <span class="date">2027-01-01</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🔒 ڈیٹا اور رازداری</h2>
       <p>آپ کی فائلیں فون پر خفیہ رکھی جاتی ہیں۔ ڈویلپر کو نہیں ملتیں۔ اکاؤنٹ کی ضرورت نہیں۔</p>
+    </div>
+
+    <div class="section-card">
+      <h2>📢 اشتہارات</h2>
       <p>Huawei Ads کے اشتہار انٹرنیٹ استعمال کرتے ہیں اور آلے، نیٹ ورک اور اشتہاری شناخت کی معلومات جمع کر سکتے ہیں۔ آپ کی فائلیں نہیں بھیجی جاتیں۔</p>
+    </div>
+
+    <div class="highlight-box">
+      <span>✅</span>
+      <span>آپ ترتیبات میں کسی بھی وقت اشتہار سے انکار کر سکتے ہیں؛ ایپ چلتی رہے گی۔ اشتہار ذاتی نوعیت کے نہیں۔</span>
+    </div>
+
+    <div class="section-card">
+      <h2>🛡️ بچے</h2>
       <p>ایپ بچوں کے لیے نہیں ہے۔</p>
+    </div>
+
+    <div class="section-card">
+      <h2>🗑️ ڈیٹا حذف کرنا</h2>
       <p>ایپ ہٹانے سے اس کا ڈیٹا مٹ جاتا ہے۔</p>
-      <p>رابطہ: asaadrasheed@gmail.com (2027-01-01)</p>
-      <p><strong>آپ ترتیبات میں کسی بھی وقت اشتہار سے انکار کر سکتے ہیں؛ ایپ چلتی رہے گی۔ اشتہار ذاتی نوعیت کے نہیں۔</strong></p>
-    </section>
-  </div>
+    </div>
+
+    <div class="section-card">
+      <h2>✉️ رابطہ</h2>
+      <p>رابطہ: <a class="contact-link" href="mailto:asaadrasheed@gmail.com">asaadrasheed@gmail.com</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2027 PW Vault • Asaad S. A. Rasheed</span>
+  </footer>
+</div>
+
+<script>
+  const rtlLangs = ['ar', 'ur'];
+
+  function switchLang(lang) {
+    const isRtl = rtlLangs.includes(lang);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
+
+    document.querySelectorAll('.lang-panel').forEach(panel => {
+      panel.classList.remove('active');
+    });
+
+    const targetPanel = document.getElementById('panel-' + lang);
+    if (targetPanel) {
+      targetPanel.classList.add('active');
+    }
+  }
+</script>
+
 </body>
 </html>
